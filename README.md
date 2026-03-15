@@ -2,7 +2,9 @@
 
 The official web landing page for **Qadha al-Salah**, a premium mobile application designed to help Muslims track and fulfill their missed (Qadha) prayers with ease and elegance.
 
-**Live Website:** [abidiahmed.com](https://abidiahmed.com)
+**Live Website:** [abidiahmed.com](https://abidiahmed.com)  
+**Source Code:** [github.com/abidiahmedcom/qadha-salah](https://github.com/abidiahmedcom/qadha-salah)  
+**Project Template:** [abidiahmed.com/projects/qadha-web](https://abidiahmed.com/projects/qadha-web/)
 
 ## ✨ Features
 
@@ -11,6 +13,14 @@ The official web landing page for **Qadha al-Salah**, a premium mobile applicati
 - **SEO Optimized:** Fully optimized with Meta tags, Open Graph protocol, and JSON-LD structured data.
 - **Fully Responsive:** Optimized for Mobile, Tablet, and Desktop devices.
 - **Fast Performance:** Minimal dependencies, using Tailwind CSS and Lucide icons via CDN.
+
+## 📸 Screenshots
+
+<p align="center">
+  <img src="screenshots/light-mode.png" width="400" alt="Light Mode">
+  <img src="screenshots/dark-mode.png" width="400" alt="Dark Mode">
+</p>
+
 
 ## 🛠️ Tech Stack
 
