@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Qadha al-Salah</title>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            blue: '#2563EB',
+                            light: '#3B82F6',
+                            soft: 'rgba(37, 99, 235, 0.1)',
+                            glow: 'rgba(37, 99, 235, 0.2)',
+                            dark: '#3B82F6', // Dark mode primary blue
+                            'dark-light': '#60A5FA', // Dark mode primary light
+                            'dark-soft': 'rgba(59, 130, 246, 0.15)', // Dark mode primary soft
+                            'dark-glow': 'rgba(59, 130, 246, 0.25)', // Dark mode primary glow
+                        },
+                        accent: {
+                            DEFAULT: '#1D4ED8',
+                            light: '#2563EB',
+                            soft: 'rgba(29, 78, 216, 0.1)',
+                            dark: '#60A5FA', // Dark mode accent
+                        },
+                        ui: {
+                            base: '#FFFFFF',
+                            card: 'rgba(255, 255, 255, 0.9)',
+                            'card-solid': '#FFFFFF',
+                            input: 'rgba(245, 245, 245, 0.8)',
+                            'dark-base': '#0F172A',
+                            'dark-card': 'rgba(30, 41, 59, 0.9)',
+                            'dark-card-solid': '#1E293B',
+                        },
+                        text: {
+                            primary: '#0F172A',
+                            secondary: '#475569',
+                            muted: '#94A3B8',
+                            inverse: '#FFFFFF',
+                            'dark-primary': '#F8FAFC',
+                            'dark-secondary': '#CBD5E1',
+                            'dark-muted': '#94A3B8',
+                        },
+                        border: {
+                            DEFAULT: 'rgba(37, 99, 235, 0.15)',
+                            strong: 'rgba(37, 99, 235, 0.3)',
+                            dark: 'rgba(59, 130, 246, 0.2)',
+                        },
+                        shadow: {
+                            DEFAULT: 'rgba(37, 99, 235, 0.05)',
+                            strong: 'rgba(37, 99, 235, 0.15)',
+                        },
+                        status: {
+                            success: '#10B981',
+                            warning: '#F59E0B',
+                            danger: '#EF4444',
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-gradient': 'linear-gradient(145deg, #2563EB 0%, #60A5FA 100%)',
+                        'card-gradient': 'linear-gradient(165deg, rgba(255,255,255,1), rgba(248,250,252,1))',
+                        'accent-gradient': 'linear-gradient(135deg, #1D4ED8, #3B82F6)',
+                        'dark-hero-gradient': 'linear-gradient(145deg, #3B82F6 0%, #1D4ED8 100%)',
+                        'dark-card-gradient': 'linear-gradient(165deg, rgba(30,41,59,1), rgba(15,23,42,1))',
+                    },
+                    animation: {
+                        mover: 'mover 4s ease-in-out infinite'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-ui-text-primary bg-ui-base dark:bg-ui-dark-base dark:text-ui-dark-primary transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Theme Toggle -->
+    <div class="fixed top-6 right-6 z-[100]">
+        <button id="theme-toggle" class="p-3 rounded-full bg-ui-base dark:bg-ui-dark-card border-2 border-border dark:border-border-dark shadow-xl text-text-secondary dark:text-text-dark-secondary hover:text-primary-blue dark:hover:text-primary-dark-light hover:border-primary-blue dark:hover:border-primary-dark-light transition-all transform hover:-translate-y-1" aria-label="Toggle theme">
+            <i data-lucide="sun" id="theme-icon-light" class="hidden w-5 h-5"></i>
+            <i data-lucide="moon" id="theme-icon-dark" class="w-5 h-5"></i>
+        </button>
+    </div>
+
+    <section class="relative w-full min-h-screen py-24 lg:py-0 flex items-center justify-center overflow-hidden" id="home">
+        
+        <!-- Background Decor Shape - decoupled to stick to top right -->
+        <div class="absolute top-0 right-0 z-0 pointer-events-none
+                    w-[60rem] h-[25rem] rounded-[20rem]
+                    md:w-[50rem] md:h-[45rem] md:rounded-[30rem]
+                    bg-hero-gradient dark:bg-dark-hero-gradient 
+                    rotate-[-45deg]
+                    translate-x-[60%] -translate-y-[50%]
+                    md:translate-x-[20%] md:-translate-y-[20%]
+                    lg:translate-x-[35%] lg:translate-y-[-25%]"></div>
+
+        <div class="container relative z-10 mx-auto px-4">
+            <!-- Mobile/Tablet ONLY Header (shown above phone, hidden on desktop) -->
+            <div class="block lg:hidden text-center mb-8 relative z-20">
+                <h6 class="text-xs md:text-sm font-bold tracking-wider mb-2 text-text-secondary dark:text-text-dark-secondary">NEVER MISS A PRAYER AGAIN</h6>
+                <h4 class="font-bold leading-tight text-xl sm:text-2xl md:text-3xl mb-4 text-text-primary dark:text-text-dark-primary">Qadha al-Salah</h4>
+            </div>
+
+            <div class="relative grid lg:grid-cols-12 grid-cols-1 items-center gap-[30px]">
+                <div class="lg:col-span-6 text-center lg:text-start flex flex-col justify-center order-2 lg:order-1 pt-6 lg:pt-0">
+                    <div class="lg:me-6">
+                        <!-- Desktop ONLY Header (hidden on mobile, shown beside phone on desktop) -->
+                        <div class="hidden lg:block">
+                            <h6 class="text-xs md:text-sm font-bold tracking-wider mb-2 text-text-secondary dark:text-text-dark-secondary">NEVER MISS A PRAYER AGAIN</h6>
+                            <h4 class="font-bold lg:leading-tight leading-tight text-3xl md:text-4xl lg:text-5xl mb-4 text-text-primary dark:text-text-dark-primary">Qadha al-Salah</h4>
+                        </div>
+                        
+                        <p class="text-text-muted dark:text-text-dark-muted text-sm md:text-base max-w-xl mx-auto lg:ms-0">The perfect companion to help Muslims track and fulfill their missed (Qadha) prayers with ease.</p>
+
+                        <div class="subcribe-form mt-4 mb-2">
+                            <form class="relative max-w-lg mx-auto lg:ms-0">
+                                <i data-lucide="mail" class="w-4 h-4 absolute top-[13px] start-5 text-text-muted dark:text-text-dark-muted"></i>
+                                <input type="email" id="subcribe" name="email" class="form-input border-0 py-3 ps-12 pe-12 w-full h-[45px] outline-none text-text-primary dark:text-text-dark-primary rounded-full bg-ui-input dark:bg-ui-dark-card shadow-shadow dark:shadow-shadow-strong focus:border-0 focus:ring-0 text-sm" placeholder="Your Email Address :">
+                                <button type="submit" class="w-[42px] h-[42px] inline-flex items-center justify-center rounded-full align-middle absolute top-[1px] end-[2px] bg-primary-blue hover:bg-primary-light border-primary-blue text-text-inverse transition-colors"><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                            </form>
+                        </div>
+    
+                        <span class="text-text-muted dark:text-text-dark-muted font-medium text-xs md:text-sm block mt-2">Looking for help? <a href="mailto:contact@abidiahmed.com" class="text-primary-blue dark:text-primary-dark-light hover:text-accent-light dark:hover:text-accent-dark transition-colors">contact@abidiahmed.com</a> | <a href="https://github.com/abidiahmedcom/qadha-salah" target="_blank" class="text-primary-blue dark:text-primary-dark-light hover:text-accent-light dark:hover:text-accent-dark transition-colors">GitHub</a> | <a href="privacy.html" class="text-primary-blue dark:text-primary-dark-light hover:text-accent-light dark:hover:text-accent-dark transition-colors">Privacy Policy</a></span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 mt-6 md:mt-8 lg:mt-0 flex items-center justify-center order-1 lg:order-2">
+                    <div class="relative w-full">
+                        
+                        <!-- Single Phone Mockup with Slider -->
+                        <div class="relative z-10 w-[220px] sm:w-[260px] md:w-[320px] lg:w-[280px] mx-auto lg:ms-auto lg:me-0 xl:me-20 rounded-[36px] bg-ui-base dark:bg-ui-dark-card p-2 lg:p-[10px] shadow-[0_30px_60px_-15px_rgba(37,99,235,0.3)] border border-border dark:border-border-dark animate-mover">
+                            
+                            <!-- Phone Notch / Dynamic Island area -->
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 h-5 lg:h-6 w-20 lg:w-28 bg-ui-dark-base rounded-b-2xl lg:rounded-b-3xl z-20 backdrop-blur-sm"></div>
+
+                            <!-- Screen Container (Slider) -->
+                            <div class="rounded-[28px] overflow-hidden bg-ui-input dark:bg-ui-dark-base border border-border dark:border-border-dark relative w-full aspect-[2/4.2] shadow-inner">
+                                
+                                <div id="screenshot-slider" class="flex h-full w-full transition-transform duration-700 ease-in-out">
+                                    
+                                    <!-- Slide 1: Welcome -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-welcome-1.jpg" class="w-full h-full object-contain block dark:hidden" alt="Welcome Screen Light">
+                                        <img src="./assets/images/dark-mode-welcome-1.jpg" class="w-full h-full object-contain hidden dark:block" alt="Welcome Screen Dark">
+                                    </div>
+                                    
+                                    <!-- Slide 2: Missed Prayers -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-missed-prayers-2.jpg" class="w-full h-full object-contain block dark:hidden" alt="Missed Prayers Light">
+                                        <img src="./assets/images/dark-mode-missed-prayers-2.jpg" class="w-full h-full object-contain hidden dark:block" alt="Missed Prayers Dark">
+                                    </div>
+
+                                    <!-- Slide 3: Daily Goal -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-daily-goal-3.jpg" class="w-full h-full object-contain block dark:hidden" alt="Daily Goal Light">
+                                        <img src="./assets/images/dark-mode-daily-goal-3.jpg" class="w-full h-full object-contain hidden dark:block" alt="Daily Goal Dark">
+                                    </div>
+                                    
+                                    <!-- Slide 4: All Set -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-all-set-4.jpg" class="w-full h-full object-contain block dark:hidden" alt="All Set Light">
+                                        <img src="./assets/images/dark-mode-all-set-4.jpg" class="w-full h-full object-contain hidden dark:block" alt="All Set Dark">
+                                    </div>
+
+                                    <!-- Slide 5: Login -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-login-5.jpg" class="w-full h-full object-contain block dark:hidden" alt="Login Light">
+                                        <img src="./assets/images/dark-mode-login-5.jpg" class="w-full h-full object-contain hidden dark:block" alt="Login Dark">
+                                    </div>
+
+                                    <!-- Slide 6: Dashboard -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-dashboard-6.jpg" class="w-full h-full object-contain block dark:hidden" alt="Dashboard Light">
+                                        <img src="./assets/images/dark-mode-dashboard-5.jpg" class="w-full h-full object-contain hidden dark:block" alt="Dashboard Dark">
+                                    </div>
+                                    
+                                    <!-- Slide 7: Log Prayers -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-log-prayers-7.jpg" class="w-full h-full object-contain block dark:hidden" alt="Log Prayers Light">
+                                        <img src="./assets/images/dark-mode-log-prayers-6.jpg" class="w-full h-full object-contain hidden dark:block" alt="Log Prayers Dark">
+                                    </div>
+
+                                    <!-- Slide 8: Progress -->
+                                    <div class="min-w-full h-full p-2">
+                                        <img src="./assets/images/light-mode-progress-8.jpg" class="w-full h-full object-contain block dark:hidden" alt="Progress Light">
+                                        <img src="./assets/images/dark-mode-progress-7.jpg" class="w-full h-full object-contain hidden dark:block" alt="Progress Dark">
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script>
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const iconLight = document.getElementById('theme-icon-light');
+        const iconDark = document.getElementById('theme-icon-dark');
+        
+        const savedTheme = localStorage.getItem('theme');
+        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        let currentTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+
+        function updateTheme(theme) {
+            const htmlNode = document.documentElement;
+            if (theme === 'dark') {
+                htmlNode.classList.add('dark');
+                htmlNode.classList.remove('light');
+                htmlNode.setAttribute('data-theme', 'dark');
+                iconDark.classList.add('hidden');
+                iconLight.classList.remove('hidden');
+            } else {
+                htmlNode.classList.remove('dark');
+                htmlNode.classList.add('light');
+                htmlNode.removeAttribute('data-theme');
+                iconLight.classList.add('hidden');
+                iconDark.classList.remove('hidden');
+            }
+            localStorage.setItem('theme', theme);
+        }
+
+        // Apply on load
+        updateTheme(currentTheme);
+
+        // Toggle on click
+        themeToggle.addEventListener('click', () => {
+            currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+            updateTheme(currentTheme);
+        });
+
+        // Auto-playing Screenshot Carousel Logic
+        const slider = document.getElementById('screenshot-slider');
+        const slides = slider.children;
+        const totalSlides = slides.length;
+        let currentSlide = 0;
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+
+        // Change slide every 3 seconds
+        setInterval(nextSlide, 3500);
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Form submission prevent default behavior
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+        });
+    </script>
+</body>
+</html>

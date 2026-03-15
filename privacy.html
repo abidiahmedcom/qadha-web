@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Privacy Policy - Qadha al-Salah</title>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            blue: '#2563EB',
+                            light: '#3B82F6',
+                            soft: 'rgba(37, 99, 235, 0.1)',
+                            glow: 'rgba(37, 99, 235, 0.2)',
+                            dark: '#3B82F6', // Dark mode primary blue
+                            'dark-light': '#60A5FA', // Dark mode primary light
+                            'dark-soft': 'rgba(59, 130, 246, 0.15)', // Dark mode primary soft
+                            'dark-glow': 'rgba(59, 130, 246, 0.25)', // Dark mode primary glow
+                        },
+                        ui: {
+                            base: '#FFFFFF',
+                            card: 'rgba(255, 255, 255, 0.9)',
+                            'dark-base': '#0F172A',
+                            'dark-card': 'rgba(30, 41, 59, 0.9)',
+                        },
+                        text: {
+                            primary: '#0F172A',
+                            secondary: '#475569',
+                            muted: '#94A3B8',
+                            inverse: '#FFFFFF',
+                            'dark-primary': '#F8FAFC',
+                            'dark-secondary': '#CBD5E1',
+                            'dark-muted': '#94A3B8',
+                        },
+                        border: {
+                            DEFAULT: 'rgba(37, 99, 235, 0.15)',
+                            dark: 'rgba(59, 130, 246, 0.2)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans antialiased text-ui-text-primary bg-ui-base dark:bg-ui-dark-base dark:text-ui-dark-primary transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Theme Toggle -->
+    <div class="fixed top-6 right-6 z-[100]">
+        <button id="theme-toggle" class="p-3 rounded-full bg-ui-base dark:bg-ui-dark-card border-2 border-border dark:border-border-dark shadow-xl text-text-secondary dark:text-text-dark-secondary hover:text-primary-blue dark:hover:text-primary-dark-light hover:border-primary-blue dark:hover:border-primary-dark-light transition-all transform hover:-translate-y-1" aria-label="Toggle theme">
+            <i data-lucide="sun" id="theme-icon-light" class="hidden w-5 h-5"></i>
+            <i data-lucide="moon" id="theme-icon-dark" class="w-5 h-5"></i>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-ui-base/80 dark:bg-ui-dark-base/80 backdrop-blur-md border-b border-border dark:border-border-dark">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 text-text-primary dark:text-text-dark-primary font-bold text-xl hover:text-primary-blue dark:hover:text-primary-dark-light transition-colors">
+                <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                Back to Home
+            </a>
+            <span class="font-semibold px-4 py-1.5 rounded-full bg-primary-soft dark:bg-primary-dark-soft text-primary-blue dark:text-primary-dark-light text-sm">
+                Qadha al-Salah
+            </span>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 pt-32 pb-24 max-w-3xl">
+        <div class="mb-12">
+            <h1 class="text-3xl md:text-5xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">Privacy Policy</h1>
+            <p class="text-text-muted dark:text-text-dark-muted font-medium">Last updated: March 15, 2026</p>
+        </div>
+
+        <div class="space-y-8 text-text-secondary dark:text-text-dark-secondary leading-relaxed">
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">1. Information Collection and Use</h2>
+                <p class="mb-4">Qadha al-Salah ("we," "our," or "us") respects your privacy. Our application is designed to help you track your missed prayers locally on your device.</p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li><strong>Local Data:</strong> By default, all your prayer tracking data is stored locally on your device. We do not transmit this data to our servers unless you explicitly choose to use our cloud backup or synchronization features.</li>
+                    <li><strong>Account Information:</strong> If you choose to create an account for synchronization/backup purposes, we collect basic information such as your email address and authentication credentials (like Google Sign-In data).</li>
+                    <li><strong>Usage Analytics:</strong> We may collect anonymous, aggregated usage data to improve our app's performance and user experience. This data cannot be used to identify you personally.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">2. Third-Party Services</h2>
+                <p class="mb-4">Our app uses third-party services that may collect information used to identify you. These services have their own Privacy Policies.</p>
+                <ul class="list-disc pl-5 space-y-2">
+                    <li><strong>Authentication:</strong> We use Google Identity Services for authentication if you choose to sign in.</li>
+                    <li><strong>Analytics & Crash Reporting:</strong> We may use tools like Google Analytics or Firebase Crashlytics to monitor application stability and usage patterns.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">3. Data Security</h2>
+                <p>We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. Any synchronized data is transmitted over secure, encrypted connections (HTTPS) and stored securely.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">4. Children's Privacy</h2>
+                <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13 years of age.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">5. Changes to This Privacy Policy</h2>
+                <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
+            </section>
+
+            <section>
+                <h2 class="text-xl md:text-2xl font-bold mb-4 text-text-primary dark:text-text-dark-primary">6. Contact Us</h2>
+                <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+                <div class="mt-4">
+                    <a href="mailto:contact@abidiahmed.com" class="font-medium text-primary-blue dark:text-primary-dark-light hover:underline inline-flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4"></i> contact@abidiahmed.com
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-border dark:border-border-dark py-8 text-center text-text-muted dark:text-text-dark-muted text-sm px-4">
+        <p>&copy; 2026 Qadha al-Salah. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Theme Toggle Logic
+        const themeToggle = document.getElementById('theme-toggle');
+        const iconLight = document.getElementById('theme-icon-light');
+        const iconDark = document.getElementById('theme-icon-dark');
+        
+        const savedTheme = localStorage.getItem('theme');
+        const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        let currentTheme = savedTheme || (systemPrefersDark ? 'dark' : 'light');
+
+        function updateTheme(theme) {
+            const htmlNode = document.documentElement;
+            if (theme === 'dark') {
+                htmlNode.classList.add('dark');
+                htmlNode.classList.remove('light');
+                htmlNode.setAttribute('data-theme', 'dark');
+                iconDark.classList.add('hidden');
+                iconLight.classList.remove('hidden');
+            } else {
+                htmlNode.classList.remove('dark');
+                htmlNode.classList.add('light');
+                htmlNode.removeAttribute('data-theme');
+                iconLight.classList.add('hidden');
+                iconDark.classList.remove('hidden');
+            }
+            localStorage.setItem('theme', theme);
+        }
+
+        // Apply on load
+        updateTheme(currentTheme);
+
+        // Toggle on click
+        themeToggle.addEventListener('click', () => {
+            currentTheme = currentTheme === 'light' ? 'dark' : 'light';
+            updateTheme(currentTheme);
+        });
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
