@@ -4,7 +4,8 @@ The official web landing page for **Qadha al-Salah**, a premium mobile applicati
 
 **Live Website:** [abidiahmed.com](https://abidiahmed.com)  
 **Source Code:** [github.com/abidiahmedcom/qadha-salah](https://github.com/abidiahmedcom/qadha-salah)  
-**Project Template:** [abidiahmed.com/projects/qadha-web](https://abidiahmed.com/projects/qadha-web/)
+**Project Template:** [abidiahmed.com/projects/qadha-web](https://abidiahmed.com/projects/qadha-web/)  
+**APKPure:** [apkpure.com/p/app.qadhasalah](https://apkpure.com/p/app.qadhasalah)
 
 ## ✨ Features
 
